@@ -7,6 +7,9 @@ ignore = [
     # both of these. Neither has a safe upgrade upstream yet; they are build-time
     # image tooling, not on the server/CLI request path.
     "RUSTSEC-2024-0436", # paste is unmaintained (rav1e -> ravif -> image, via asset-gen)
+
+    # No patched release exists. Transitive via futures-util (async runtime stack).
+    "RUSTSEC-2026-0441", # pin-utils is unmaintained
 ]
 
 [licenses]
